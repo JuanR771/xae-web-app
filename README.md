@@ -8,7 +8,7 @@ Aplicación Angular con estética industrial-espacial inspirada en interfaces de
 
 ## Tecnologías
 
-- **Framework**: Angular 21
+- **Framework**: Angular 
 - **Estilos**: SCSS con temática retro-futurista
 - **Fuentes**: Orbitron (títulos) + Roboto Mono (texto)
 - **Colores principales**: Cyan (#00ffff), Amber (#ffaa00)
@@ -18,10 +18,6 @@ Aplicación Angular con estética industrial-espacial inspirada en interfaces de
 ## Instalación
 
 ```bash
-# Clonar el repositorio
-git clone <tu-repositorio>
-cd xae-web-app
-
 # Instalar dependencias
 npm install
 ```
@@ -49,27 +45,36 @@ npm run start:full
 | `demo@javeriana.edu.co` | `demo123` | Miembro |
 | `admin@javeriana.edu.co` | `admin123` | Administrador |
 
-## Endpoints API (Testables con Postman)
+## Endpoints Implementados (14)
 
-### Autenticación
+| Método | Endpoint | Descripción | Auth |
+|--------|----------|-------------|------|
+| POST | `/api/v1/auth/login` | Autenticación con email/password | No |
+| POST | `/api/v1/auth/register` | Registro de nuevo usuario | No |
+| POST | `/api/v1/auth/refresh` | Refresh de token JWT | No |
+| GET | `/api/v1/user/profile` | Perfil del usuario autenticado | Sí |
+| PUT | `/api/v1/user/profile` | Actualizar perfil del usuario | Sí |
+| GET | `/api/v1/projects` | Listado de proyectos públicos | No |
+| GET | `/api/v1/projects/:id` | Detalle de proyecto específico | No |
+| GET | `/api/v1/members` | Listado de miembros del semillero | No |
+| GET | `/api/v1/members/:id` | Detalle de miembro específico | No |
+| GET | `/api/v1/tasks` | Listado de tareas | No |
+| GET | `/api/v1/tasks/:id` | Detalle de tarea específica | No |
+| GET | `/api/v1/printer` | Información de la impresora 3D | No |
+| GET | `/api/v1/reservations` | Listado de reservas | No |
+| POST | `/api/v1/reservations` | Crear nueva reserva | No |
+
+## Endpoints Testeados con Postman (7)
+
 | Método | Endpoint | Descripción |
 |--------|----------|-------------|
-| POST | `/api/v1/auth/login` | Iniciar sesión |
-| POST | `/api/v1/auth/register` | Registrar usuario |
-| POST | `/api/v1/auth/refresh` | Refrescar token JWT |
-| GET | `/api/v1/user/profile` | Perfil usuario autenticado |
-
-### Datos
-| Método | Endpoint | Descripción |
-|--------|----------|-------------|
-| GET | `/api/v1/projects` | Lista de proyectos |
-| GET | `/api/v1/projects/:id` | Detalle de proyecto |
-| GET | `/api/v1/members` | Lista de miembros |
-| GET | `/api/v1/members/:id` | Detalle de miembro |
-| GET | `/api/v1/tasks` | Lista de tareas |
-| GET | `/api/v1/printer` | Info de impresora 3D |
-| GET | `/api/v1/reservations` | Reservas de impresora |
-| POST | `/api/v1/reservations` | Nueva reserva |
+| POST | `/api/v1/auth/login` | Autenticación con email/password |
+| POST | `/api/v1/auth/register` | Registro de nuevo usuario |
+| POST | `/api/v1/auth/refresh` | Refresh de token JWT |
+| GET | `/api/v1/projects` | Listado de proyectos públicos |
+| GET | `/api/v1/projects/:id` | Detalle de proyecto específico |
+| GET | `/api/v1/members` | Listado de miembros del semillero |
+| GET | `/api/v1/user/profile` | Perfil del usuario autenticado |
 
 
 
