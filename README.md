@@ -25,13 +25,13 @@ npm install
 ## Ejecución
 
 ```bash
-# Solo Mock Server (para probar con Postman)
+# Solo Mock Server
 npm run server
 
-# Solo Angular (desarrollo)
+# Solo Angular 
 npm start
 
-# Ambos juntos (recomendado)
+# Ambos juntos 
 npm run start:full
 ```
 
